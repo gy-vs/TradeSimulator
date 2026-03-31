@@ -463,8 +463,9 @@ const handleAnalysis = async () => {
   try {
     const result = await analysisApi.calculate({
       stock_codes: filterForm.value.stockCodes.length ? filterForm.value.stockCodes : null,
-      start_date: filterForm.value.dateRange?.[1] || null,
-      end_date: filterForm.value.dateRange?.[0] || null,
+      // 注意：原代码 start_date 和 end_date 顺序写反了，导致日期筛选失效
+      start_date: filterForm.value.dateRange?.[0] || null,
+      end_date: filterForm.value.dateRange?.[1] || null,
       hold_minutes: filterForm.value.holdMinutes
     })
     

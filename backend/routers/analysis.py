@@ -65,8 +65,8 @@ def export_csv(
         hold_minutes=hold_minutes
     )
     
-    # 生成 CSV
-    csv_content = generate_csv_content(result["top5"])
+    # 生成 CSV（注意：原代码错误地使用了 top5 而不是完整的 minute_data，导致只导出 5 条记录）
+    csv_content = generate_csv_content(result["minute_data"])
     
     # 添加 BOM 以支持中文
     csv_with_bom = "\ufeff" + csv_content
