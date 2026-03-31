@@ -66,7 +66,7 @@ def export_csv(
     )
     
     # 生成 CSV
-    csv_content = generate_csv_content(result["top5"])
+    csv_content = generate_csv_content(result["minute_data"])
     
     # 添加 BOM 以支持中文
     csv_with_bom = "\ufeff" + csv_content
