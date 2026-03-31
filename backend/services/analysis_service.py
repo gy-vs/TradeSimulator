@@ -85,7 +85,7 @@ def simulate_single_trade(
     if buy_price <= 0:
         return 0.0, False
     
-    return_rate = (buy_price - sell_price) / buy_price * 100
+    return_rate = (sell_price - buy_price) / buy_price * 100
     is_win = return_rate > 0
     
     return return_rate, is_win
