@@ -463,8 +463,8 @@ const handleAnalysis = async () => {
   try {
     const result = await analysisApi.calculate({
       stock_codes: filterForm.value.stockCodes.length ? filterForm.value.stockCodes : null,
-      start_date: filterForm.value.dateRange?.[1] || null,
-      end_date: filterForm.value.dateRange?.[0] || null,
+      start_date: filterForm.value.dateRange?.[0] || null,
+      end_date: filterForm.value.dateRange?.[1] || null,
       hold_minutes: filterForm.value.holdMinutes
     })
     
